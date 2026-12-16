@@ -1,0 +1,11 @@
+Register OK -> redirected to http://localhost:3000/login
+Duplicate email -> That email is already registered.
+Not logged in, /account -> http://localhost:3000/login
+Wrong password -> Email or password is incorrect.
+Unknown email  -> Email or password is incorrect.
+Login OK -> http://localhost:3000/account | Signed in as Test Student (student@example.com).
+Cookie flags: httpOnly=true secure=true sameSite=Lax path=/ expires in ~24h
+document.cookie = ""
+Logout -> http://localhost:3000/login
+Cookie after logout: []
+Old (stolen) cookie replayed, /account -> http://localhost:3000/login

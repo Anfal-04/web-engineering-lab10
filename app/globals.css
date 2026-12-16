@@ -1,0 +1,12 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.5; color: #1a1a2e; background: #f7f7fb; }
+nav ul { display: flex; gap: 1rem; list-style: none; margin: 0; padding: 1rem 1.5rem; background: #1a1a2e; }
+.nav-link { color: #fff; text-decoration: none; }
+.nav-link:hover { text-decoration: underline; }
+main { max-width: 32rem; margin: 2rem auto; padding: 0 1rem; }
+form { display: grid; gap: .5rem; }
+.span-all { grid-column: 1 / -1; margin: 0; }
+label { display: grid; gap: .25rem; }
+input { padding: .5rem; font: inherit; }
+button { padding: .6rem 1rem; font: inherit; cursor: pointer; }
+[role="alert"] { color: #b00020; }

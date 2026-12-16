@@ -1,0 +1,11 @@
+No config path provided, using default 'drizzle.config.ts'
+Reading config file '/home/claude/lab10/drizzle.config.ts'
+3 tables
+messages 3 columns 0 indexes 0 fks
+sessions 3 columns 0 indexes 1 fks
+users 4 columns 0 indexes 0 fks
+
+[✓] Your SQL migration file ➜ drizzle/0000_auth.sql 🚀
+No config path provided, using default 'drizzle.config.ts'
+Reading config file '/home/claude/lab10/drizzle.config.ts'
+[⣷] applying migrations...[2K[1G[✓] migrations applied successfully!
